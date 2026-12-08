@@ -1,0 +1,32 @@
+/* Для основного текста */
+body {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+}
+
+/* Для главного заголовка */
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 48px;
+}
+
+/* Для подзаголовков */
+h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 32px;
+}
+
+/* Для цитат или акцентов */
+.quote {
+  font-family: 'Dancing Script', cursive;
+  font-size: 26px;
+}
+
+
+
+/* color */
+#dfc8b8 ++
+#d1c3ba
+#947d6d
+#dad7c6
+#adab94
