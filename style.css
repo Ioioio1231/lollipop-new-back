@@ -2007,3 +2007,10 @@ select {
     box-shadow: none !important;
   }
 }
+
+
+.section-info-english-second,
+.reviews-photo-section {
+  background: #00ff00 !important;
+  box-shadow: none !important;
+}
