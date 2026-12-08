@@ -1999,18 +1999,4 @@ select {
 }
 
 
-@media (max-width: 768px) {
-  .section-info-english-second,
-  .reviews-photo-section {
-    background-color: #f7d8a9 !important; /* замените на нужный оттенок */
-    background-image: none !important;
-    box-shadow: none !important;
-  }
-}
 
-
-.section-info-english-second,
-.reviews-photo-section {
-  background: #00ff00 !important;
-  box-shadow: none !important;
-}
