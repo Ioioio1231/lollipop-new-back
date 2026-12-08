@@ -1997,3 +1997,13 @@ select {
       inset 0 0 0 2px rgba(255, 255, 255, 0.35) !important;
   }
 }
+
+
+@media (max-width: 768px) {
+  .section-info-english-second,
+  .reviews-photo-section {
+    background-color: #f7d8a9 !important; /* замените на нужный оттенок */
+    background-image: none !important;
+    box-shadow: none !important;
+  }
+}
